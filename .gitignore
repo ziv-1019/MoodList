@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+*.log
+*.csv
+*.xlsx
+output/
+.DS_Store
+!data/sample_scored.csv
+!data/demo_lyrics.csv
+data/lyrics.csv
+data/scored.csv
