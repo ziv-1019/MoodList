@@ -30,4 +30,4 @@ The [summary](results/processing_summary.txt) covers 6,827 playlist entries. Lov
 
 ![Mood counts, mean scores and confidence across 6,827 playlist entries](results/emotion_analysis_visualization.png)
 
-[Ranked playlists](results/emotion_playlists.json) · [HTML report](results/playlist_report.html) · [Scoring log](docs/scoring_run.jpg)
+[Ranked playlists](results/emotion_playlists.json) · [Scoring log](docs/scoring_run.jpg)
